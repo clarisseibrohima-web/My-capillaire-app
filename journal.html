@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal Capillaire</title>
+  <link rel="stylesheet" href="style/style.css">
+  <script src="https://unpkg.com/lucide/dist/lucide.min.js"></script>
+</head>
+<body>
+
+<header><i data-lucide="book-open"></i> Journal Capillaire</header>
+
+<!-- ===== JOURNAL DU JOUR ===== -->
+<section class="carte">
+  <h3>📝 Journal du jour</h3>
+  <select id="etatCheveux">
+    <option value="">État des cheveux</option>
+    <option value="Hydratés">Hydratés</option>
+    <option value="Secs">Secs</option>
+    <option value="Cassants">Cassants</option>
+    <option value="Définis">Bien définis</option>
+    <option value="Fatigués">Fatigués</option>
+  </select>
+
+  <input type="text" id="produitsJournal" placeholder="Produits utilisés (optionnel)">
+  <textarea id="noteJournal" placeholder="Notes / ressentis"></textarea>
+  
+
+  <button onclick="ajouterNote()"><i data-lucide="plus-circle"></i> Ajouter</button>
+
+  <label>Filtrer par date :</label>
+  <input type="date" id="filtreDate" onchange="filtrerJournal()">
+
+  <div id="listeJournal"></div>
+</section>
+
+<!-- ===== CONSEILS / INFOS ===== -->
+<section class="carte">
+  <h3>💡 Conseils Capillaires</h3>
+  <input type="text" id="titreConseil" placeholder="Titre du conseil">
+  <textarea id="contenuConseil" placeholder="Détails / informations à retenir"></textarea>
+  <button onclick="ajouterConseil()"><i data-lucide="plus-circle"></i> Ajouter le conseil</button>
+  <div id="listeConseils"></div>
+</section>
+  
+  <section class="carte" id="evolutionPhotos">
+  <h3>📸 Photos évolution</h3>
+<input type="file" id="photoInput" accept="image/*" multiple>
+<div id="photoGallery" class="photo-gallery"></div>
+</section>
+
+<!-- ===== NAVIGATION BASSE ===== -->
+<nav class="bottom-nav">
+  <a href="conseils.html"><span>💇🏾‍♀️</span></a>
+  <a href="journal.html"><span>📗🍃</span></a>
+  <a href="routine.html"><span>✨🧴</span></a> <!-- Bouton Routine -->
+  <a href="stats.html">📊</a>
+  <a href="settings.html"><span>🥥</span></a>
+</nav>
+
+<script>
+  lucide.replace();
+</script>
+
+<script src="js/journal.js"></script>
+<script src="js/theme.js"></script>
+  <script>
+  console.log("JS chargé ✅");
+</script>
+</body>
+</html>
